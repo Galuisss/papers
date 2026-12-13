@@ -1,5 +1,10 @@
 # Papers by Xuyang Peng
 
+## Number theory
+
+- **The strong Chowla–Milnor conjecture across weights**\
+  Assuming the [period orbit bound](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf) and [étale realization lemma](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf) of OpenAI, the paper proves that for each fixed denominator $q>1$, the number $1$ and the Hurwitz zeta values $\zeta(k,a/q)$ at reduced fractions in $(0,1)$ are linearly independent over $\mathbb Q$ across all integer weights $k\ge2$. [PDF, 8 pp.](the-strong-chowla-milnor-conjecture-across-weights.pdf)
+
 ## Quantum computation
 
 - **Exponential lower bounds on approximate stabilizer rank**\
