@@ -2,6 +2,9 @@
 
 ## Number theory
 
+- **Gamma values at reduced fractions and periods of Fermat curves**\
+  A classical identity at denominator $14$ disproves the reduced-fraction prediction of Gun, Murty and Rath. The paper gives an unconditional upper bound for every denominator by counting vanishing Euler factors once per odd character. Assuming OpenAI's [period orbit bound](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf) for Fermat curves, it proves equality and computes the transcendence degree of any finite set of gamma values at positive rational arguments. [PDF, 6 pp.](gamma-values-at-reduced-fractions-and-periods-of-fermat-curves.pdf)
+
 - **The strong Chowla–Milnor conjecture across weights**\
   Assuming the [period orbit bound](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf) and [étale realization lemma](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf) of OpenAI, the paper proves that for each fixed denominator $q>1$, the number $1$ and the Hurwitz zeta values $\zeta(k,a/q)$ at reduced fractions in $(0,1)$ are linearly independent over $\mathbb Q$ across all integer weights $k\ge2$. [PDF, 8 pp.](the-strong-chowla-milnor-conjecture-across-weights.pdf)
 
