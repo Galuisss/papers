@@ -1,5 +1,10 @@
 # Papers by Xuyang Peng
 
+## Low-dimensional topology
+
+- **Chern–Simons rationality and volumes of Galois conjugates**\
+  Assuming OpenAI’s [period orbit bound](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf) and [étale realization lemma](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf), the paper answers [K3 Problem 3.64](https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=177) negatively. On the homology sphere obtained by $+1/2$ surgery on the mirror of $5_2$, four irreducible $SU(2)$ classes have rational Chern–Simons values and the other four have algebraically independent values. The paper also proves Nosaka’s reciprocity conjecture for $\mathrm{SL}_2(\mathbb C)$ unconditionally. [PDF, 11 pp.](chern-simons-rationality-and-volumes-of-galois-conjugates.pdf)
+
 ## Number theory
 
 - **Zagier’s dilogarithm conjecture and relations among single-valued polylogarithms**\
