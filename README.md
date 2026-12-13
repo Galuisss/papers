@@ -18,6 +18,9 @@
 
 ## Quantum computation
 
+- **Yield and reliability of exact magic distillation from symmetric states**\
+  A half-filled Dicke state of $n$ qubits yields $\Theta(n)$ perfect CCZ states on average. Requiring the failure probability to decay exponentially in the requested count reduces the optimal yield to $\Theta(\log n)$. For symmetric pure states of fixed-size blocks in prime local dimension, the many-copy exact rate is comparable to the relative entropy of magic, while the exponentially reliable yield from a single preparation scales with the second stabilizer Rényi entropy up to an additive constant. [PDF, 55 pp.](yield-and-reliability-of-exact-magic-distillation-from-symmetric-states.pdf)
+
 - **Exponential lower bounds on approximate stabilizer rank**\
   Assuming the planar correlation bound in OpenAI's [Arithmetic tensor geometry](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf), every fixed pure non-stabilizer state on finitely many qubits has exponential approximate stabilizer rank at every fixed Euclidean error below one. [PDF v2, 7 pp.](exponential-lower-bounds-on-approximate-stabilizer-rank.pdf)
 
