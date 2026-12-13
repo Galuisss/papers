@@ -11,7 +11,7 @@
 ## Quantum computation
 
 - **Exponential lower bounds on approximate stabilizer rank**\
-  Assuming the planar correlation bound in OpenAI's [Arithmetic tensor geometry](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf), every fixed pure non-stabilizer state on finitely many qubits has exponential approximate stabilizer rank at every fixed Euclidean error below one. [PDF, 7 pp.](exponential-lower-bounds-on-approximate-stabilizer-rank.pdf)
+  Assuming the planar correlation bound in OpenAI's [Arithmetic tensor geometry](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf), every fixed pure non-stabilizer state on finitely many qubits has exponential approximate stabilizer rank at every fixed Euclidean error below one. [PDF v2, 7 pp.](exponential-lower-bounds-on-approximate-stabilizer-rank.pdf)
 
 ## Representation theory
 
