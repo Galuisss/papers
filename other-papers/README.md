@@ -18,6 +18,11 @@
 **Asymptotic Foulkes' conjecture in every fixed dimension**\
   Proves Foulkes' multiplicity comparison in each fixed dimension for all sufficiently large outer degrees $a$ and every $b\ge a$. [PDF, 25 pp.](asymptotic-foulkes-conjecture-in-every-fixed-dimension.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.01518v1) · [Lean 4](https://github.com/Galuisss/foulkes-fixed-dimension-lean)
 
+## Matrix semigroups
+
+**Undecidability of identity and membership for $2\times2$ rational matrix semigroups**\
+  For every prime $p$, the identity and membership problems for finitely generated subsemigroups of $\mathrm{SL}_2(\mathbb Z[1/p])$ are computably enumerable complete. In the membership problem, the semigroup is fixed and only the upper left entry of the target varies. [PDF, 16 pp.](rational-matrix-semigroups.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02002)
+
 ## Automata theory
 
 **Generalized star height at most two**\

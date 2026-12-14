@@ -1,5 +1,11 @@
 # Selected papers by Xuyang Peng
 
+## Topological unrecognizability of the four-sphere
+
+Even when a finite triangulation is known to describe a PL integral homology four-sphere, no algorithm decides whether it is homeomorphic to $S^4$. The same undecidability holds for every fixed closed connected PL four-manifold, even when the input has the same integral homology as the target.
+
+[PDF, 16 pp.](four-sphere-recognition.pdf)
+
 ## Nonpolyhedrality of the quantum entropy cone
 
 For twenty or more parties, no finite list of linear inequalities characterizes the closed cone of von Neumann entropy vectors. Three explicit balanced coordinates give a projection whose closure has a non-exposed extreme ray. Already for twelve parties, a single inequality separates the entropy cone from the cone defined by strong subadditivity and weak monotonicity.
@@ -23,12 +29,6 @@ We construct a finitely generated, one-ended nonamenable group whose every finit
 On a fixed closed surface, the topological entropies of computably smooth diffeomorphisms are exactly the nonnegative computable reals. In dimension three and above, every nonnegative upper semicomputable real occurs. For autonomous flows the threshold shifts up by one dimension.
 
 [PDF, 36 pp.](smooth-entropy-spectra.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02028v1)
-
-## Undecidability of identity and membership for $2\times2$ rational matrix semigroups
-
-For every prime $p$, the identity and membership problems for finitely generated subsemigroups of $\mathrm{SL}_2(\mathbb Z[1/p])$ are computably enumerable complete. In the membership problem, the semigroup is fixed and only the upper left entry of the target varies.
-
-[PDF, 16 pp.](rational-matrix-semigroups.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02002)
 
 ---
 
