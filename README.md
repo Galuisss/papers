@@ -4,7 +4,7 @@
 
 Even when a finite triangulation is known to describe a PL integral homology four-sphere, no algorithm decides whether it is homeomorphic to $S^4$. The same undecidability holds for every fixed closed connected PL four-manifold, even when the input has the same integral homology as the target.
 
-[PDF, 16 pp.](four-sphere-recognition.pdf)
+[PDF, 16 pp.](four-sphere-recognition.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02090)
 
 ## Pointwise convergence of multiple ergodic averages along arithmetic progressions of arbitrary length
 
@@ -16,7 +16,7 @@ For every probability-preserving transformation $T$ and every finite tuple of bo
 
 For twenty or more parties, no finite list of linear inequalities characterizes the closed cone of von Neumann entropy vectors. Three explicit balanced coordinates give a projection whose closure has a non-exposed extreme ray. Already for twelve parties, a single inequality separates the entropy cone from the cone defined by strong subadditivity and weak monotonicity.
 
-[PDF, 35 pp.](quantum-entropy-cone.pdf)
+[PDF, 35 pp.](quantum-entropy-cone.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02058)
 
 ## Undecidability of isomorphism for smooth projective varieties
 
