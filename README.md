@@ -12,6 +12,12 @@ A single smooth projective family over the projective line realizes every comput
 
 [PDF, 24 pp.](smooth-projective-isomorphism.pdf)
 
+## One-ended Cayley graphs with uniqueness threshold one
+
+We construct a finitely generated, one-ended nonamenable group whose every finite-degree Cayley graph satisfies $p_c < 1 = p_u$ for both Bernoulli bond and site percolation. This answers a question of Benjamini and Schramm and disproves a conjecture of Lyons.
+
+[PDF, 17 pp.](one-ended-percolation.pdf)
+
 ## Entropy spectra and dimension thresholds for computably smooth dynamics
 
 On a fixed closed surface, the topological entropies of computably smooth diffeomorphisms are exactly the nonnegative computable reals. In dimension three and above, every nonnegative upper semicomputable real occurs. For autonomous flows the threshold shifts up by one dimension.
