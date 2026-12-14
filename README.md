@@ -10,7 +10,7 @@ For twenty or more parties, no finite list of linear inequalities characterizes 
 
 A single smooth projective family over the projective line realizes every computably enumerable equivalence relation by computable reduction to isomorphism of its rational fibres. For any fixed rational fibre, recognizing its isomorphism class is undecidable. The answers agree over the rationals, the algebraic numbers and the complex numbers.
 
-[PDF, 23 pp.](smooth-projective-isomorphism.pdf)
+[PDF, 24 pp.](smooth-projective-isomorphism.pdf)
 
 ## Entropy spectra and dimension thresholds for computably smooth dynamics
 
