@@ -13,6 +13,11 @@
 **From matrix kernels to intrinsic $\ell^2$-Betti numbers of groups**\
   For each $n\ge 2$, the $n$-th $\ell^2$-Betti numbers of groups of type $F_\infty$ are exactly the von Neumann kernel dimensions of rational group-ring matrices over finitely presented groups. For groups of type $FP_\infty$ over the integers, every nonnegative real occurs. [PDF, 23 pp.](intrinsic-l2-betti.pdf)
 
+## Dynamical systems
+
+**Entropy spectra and dimension thresholds for computably smooth dynamics**\
+  On a fixed closed surface, the topological entropies of computably smooth diffeomorphisms are exactly the nonnegative computable reals. In dimension three and above, every nonnegative upper semicomputable real occurs. For autonomous flows the threshold shifts up by one dimension. [PDF, 36 pp.](smooth-entropy-spectra.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02028v1)
+
 ## Representation theory
 
 **Asymptotic Foulkes' conjecture in every fixed dimension**\

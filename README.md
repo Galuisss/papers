@@ -6,6 +6,12 @@ Even when a finite triangulation is known to describe a PL integral homology fou
 
 [PDF, 16 pp.](four-sphere-recognition.pdf)
 
+## Pointwise convergence of multiple ergodic averages along arithmetic progressions of arbitrary length
+
+For every probability-preserving transformation $T$ and every finite tuple of bounded measurable functions, the averages $\frac{1}{N}\sum_{n=1}^N f_1(T^n x)\cdots f_k(T^{kn}x)$ converge almost everywhere as $N$ runs through all positive integers. The result allows noninvertible transformations and arbitrary distinct positive integer speeds.
+
+[PDF, 26 pp.](pointwise-arithmetic-progression-averages.pdf)
+
 ## Nonpolyhedrality of the quantum entropy cone
 
 For twenty or more parties, no finite list of linear inequalities characterizes the closed cone of von Neumann entropy vectors. Three explicit balanced coordinates give a projection whose closure has a non-exposed extreme ray. Already for twelve parties, a single inequality separates the entropy cone from the cone defined by strong subadditivity and weak monotonicity.
@@ -23,12 +29,6 @@ A single smooth projective family over the projective line realizes every comput
 We construct a finitely generated, one-ended nonamenable group whose every finite-degree Cayley graph satisfies $p_c < 1 = p_u$ for both Bernoulli bond and site percolation. This answers a question of Benjamini and Schramm and disproves a conjecture of Lyons.
 
 [PDF, 17 pp.](one-ended-percolation.pdf)
-
-## Entropy spectra and dimension thresholds for computably smooth dynamics
-
-On a fixed closed surface, the topological entropies of computably smooth diffeomorphisms are exactly the nonnegative computable reals. In dimension three and above, every nonnegative upper semicomputable real occurs. For autonomous flows the threshold shifts up by one dimension.
-
-[PDF, 36 pp.](smooth-entropy-spectra.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02028v1)
 
 ---
 
