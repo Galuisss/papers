@@ -1,4 +1,4 @@
-# Selected papers by Xuyang Peng
+# Selected Papers by Xuyang Peng
 
 ## Topological unrecognizability of the four-sphere
 
@@ -32,4 +32,4 @@ We construct a finitely generated, one-ended nonamenable group whose every finit
 
 ---
 
-[Other papers](other-papers/)
+[Further Contributions](further-contributions/) · [Short Papers and Other Results](other-papers/)
