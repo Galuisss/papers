@@ -10,6 +10,11 @@
 **From matrix kernels to intrinsic $\ell^2$-Betti numbers of groups**\
   For each $n\ge 2$, the $n$-th $\ell^2$-Betti numbers of groups of type $F_\infty$ are exactly the von Neumann kernel dimensions of rational group-ring matrices over finitely presented groups. For groups of type $FP_\infty$ over the integers, every nonnegative real occurs. [PDF, 23 pp.](intrinsic-l2-betti.pdf)
 
+## Probability
+
+**One-ended Cayley graphs with uniqueness threshold one**\
+  We construct a finitely generated, one-ended nonamenable group whose every finite-degree Cayley graph satisfies $p_c < 1 = p_u$ for both Bernoulli bond and site percolation. This answers a question of Benjamini and Schramm and disproves a conjecture of Lyons. [PDF, 17 pp.](one-ended-percolation.pdf)
+
 ## Dynamical systems
 
 **Entropy spectra and dimension thresholds for computably smooth dynamics**\
