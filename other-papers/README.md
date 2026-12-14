@@ -1,0 +1,36 @@
+# Other papers by Xuyang Peng
+
+## Number theory
+
+**Zagier’s dilogarithm conjecture and relations among single-valued polylogarithms**\
+  Assuming OpenAI’s [period orbit bound](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf) and [étale realization lemma](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf), the five-term relation and oddness under conjugation generate all polynomial relations among Bloch–Wigner dilogarithms at algebraic points, even over the field obtained by adjoining all logarithms of nonzero algebraic numbers to $\overline{\mathbb Q}$. For Zagier’s single-valued polylogarithms in all weights $n\ge2$, the paper gives a terminating algorithm that computes generators of the full ideal. Each generator is a rational linear relation in one weight. [PDF, 15 pp.](zagiers-dilogarithm-conjecture-and-relations-among-single-valued-polylogarithms.pdf)
+
+## Group theory
+
+**From matrix kernels to intrinsic $\ell^2$-Betti numbers of groups**\
+  For each $n\ge 2$, the $n$-th $\ell^2$-Betti numbers of groups of type $F_\infty$ are exactly the von Neumann kernel dimensions of rational group-ring matrices over finitely presented groups. For groups of type $FP_\infty$ over the integers, every nonnegative real occurs. [PDF, 23 pp.](intrinsic-l2-betti.pdf)
+
+## Representation theory
+
+**Asymptotic Foulkes' conjecture in every fixed dimension**\
+  Proves Foulkes' multiplicity comparison in each fixed dimension for all sufficiently large outer degrees $a$ and every $b\ge a$. [PDF, 25 pp.](asymptotic-foulkes-conjecture-in-every-fixed-dimension.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.01518v1) · [Lean 4](https://github.com/Galuisss/foulkes-fixed-dimension-lean)
+
+## Automata theory
+
+**Generalized star height at most two**\
+  Every regular language has generalized star height at most two. The proof gives a normal form for the languages iterated by the outer stars. [PDF, 34 pp.](generalized-star-height-at-most-two.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.01516) · [Lean 4](https://github.com/Galuisss/generalized-star-height-lean)
+
+## Type theory
+
+**Conservativity of De Morgan Cubical Type Theory in ZFC**\
+  Proves in ZFC that De Morgan cubical type theory with same-level Glue and face-lattice quantification is conservative over axiomatic HoTT. [PDF, 45 pp.](conservativity-of-de-morgan-cubical-type-theory.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.01331v2)
+
+**Positive Recursive Types and the Limits of System Fω**\
+  A closed term with one β-redex, one fold and one unfold separates positive recursive types from System Fω. Each of the three counts is optimal. [PDF, 11 pp.](positive-recursive-types-and-the-limits-of-system-f-omega.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.01529v1) · [Lean 4](https://github.com/Galuisss/positive-recursive-types-lean) · [TLCA problem 5](https://tlca.di.unito.it/opltlca/opltlcasu12.html)
+
+## Lambda calculus
+
+**Double Fixed Points and Uniform Universal Generators**\
+  Proves Statman’s two fixed-point equations are incompatible and constructs a recurrent uniform universal generator. [PDF, 25 pp.](double-fixed-points-and-uniform-universal-generators.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.01327) · [Lean 4](https://github.com/Galuisss/double-fixed-points-and-uniform-universal-generators)
+
+[Selected papers](../)
