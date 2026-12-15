@@ -10,13 +10,13 @@ The Singer conjecture predicts that all $\ell^2$-Betti numbers of a closed asphe
 
 For every smooth projective geometrically connected curve $X$ over $\mathbb Q$, each continuous section of $G_{\mathbb Q(X)}\to G_{\mathbb Q}$ fixes a unique place above a unique rational point of $X$. In particular, the restriction map splits exactly when $X$ has a rational point.
 
-[PDF, 19 pp.](birational-section-over-q.pdf)
+[PDF, 19 pp.](birational-section-over-q.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02418)
 
 ## Amenable groups are good in four-dimensional topology
 
 Every amenable group is good in the sense of Freedman and Quinn. This extends the topological disc embedding theorem to all amenable fundamental groups. In particular, every compact five-dimensional topological $s$-cobordism with amenable fundamental group is a product.
 
-[PDF, 15 pp.](amenable-groups-are-good.pdf)
+[PDF, 15 pp.](amenable-groups-are-good.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02362)
 
 ## Topological unrecognizability of the four-sphere
 
@@ -40,7 +40,7 @@ We prove Vojta’s inequality with truncated counting for points of bounded degr
 
 No computably enumerable set of finite promise CSP templates contains every polynomial-time solvable template and excludes every NP-hard one. The obstruction already occurs with seven relations and a fixed strong structure on 25 elements.
 
-[PDF, 11 pp.](finite-pcsp-inseparability.pdf)
+[PDF, 11 pp.](finite-pcsp-inseparability.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02453)
 
 ---
 

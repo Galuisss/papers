@@ -4,7 +4,7 @@
 
 No algorithm can approximate the capacity region of every two-receiver broadcast channel to within one bit per use in Hausdorff distance, even for finite alphabets and rational transition probabilities. The same one-bit obstruction holds for relay capacity when the relay observes only independent noise, sum capacity under deterministic one-sided interference, and secrecy capacity for four-state deterministic compound wiretap channels.
 
-[PDF, 26 pp.](multiuser-channel-capacity.pdf)
+[PDF, 26 pp.](multiuser-channel-capacity.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02428)
  · [Hexagon](https://hexagonmath.org/abs/2612.02428)
 
 ## The conformal limit, residual entropy, chaos and macroscopic thermalization in Majorana SYK
@@ -17,7 +17,7 @@ For the static Gaussian Majorana SYK model, we derive the conformal two-point fu
 
 For one-dimensional exclusion with a fixed finite-range jump kernel of nonzero drift whose support generates the integers, the rescaled height field converges in distribution to the KPZ fixed point in the topology of locally uniform convergence in space and time. The result includes Bernoulli initial data at every density strictly between zero and one.
 
-[PDF, 16 pp.](finite-range-kpz.pdf)
+[PDF, 16 pp.](finite-range-kpz.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02452)
 
 ## A universal Kähler group
 
