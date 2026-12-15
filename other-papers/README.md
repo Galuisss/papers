@@ -1,11 +1,5 @@
 # Other Papers by Xuyang Peng
 
-## No finite reversible generating set for multipartite pure-state entanglement
-
-Bell pairs reversibly generate all bipartite pure states under asymptotic local operations and classical communication. For any fixed number of parties greater than two, no finite list suffices at nonnegative rates with vanishing error when local dimensions are finite but unbounded.
-
-[PDF, 21 pp.](no-finite-mregs.pdf) · [aiXiv](https://aixiv.online/abs/2612.04751)
-
 ## Undecidability of isomorphism for smooth projective varieties
 
 A single smooth projective family over the projective line realizes every computably enumerable equivalence relation by computable reduction to isomorphism of its rational fibres. For any fixed rational fibre, recognizing its isomorphism class is undecidable. The answers agree over the rationals, the algebraic numbers and the complex numbers.
