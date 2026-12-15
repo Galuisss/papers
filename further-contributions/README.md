@@ -12,6 +12,12 @@ We construct a single finitely presented group that fails to be linear sofic ove
 
 [PDF, 16 pp.](linear-soficity.pdf) · [aiXiv](https://aixiv.online/abs/2612.04750)
 
+## Noncomputability of capacity in classical multiuser channels
+
+No algorithm can approximate the capacity region of every two-receiver broadcast channel to within one bit per use in Hausdorff distance, even for finite alphabets and rational transition probabilities. The same one-bit obstruction holds for relay capacity when the relay observes only independent noise, sum capacity under deterministic one-sided interference, and secrecy capacity for four-state deterministic compound wiretap channels.
+
+[PDF, 26 pp.](multiuser-channel-capacity.pdf)
+
 ## Nonpolyhedrality of the quantum entropy cone
 
 For twenty or more parties, no finite list of linear inequalities characterizes the closed cone of von Neumann entropy vectors. Three explicit balanced coordinates give a projection whose closure has a non-exposed extreme ray. Already for twelve parties, a single inequality separates the entropy cone from the cone defined by strong subadditivity and weak monotonicity.
