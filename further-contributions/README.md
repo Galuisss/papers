@@ -1,11 +1,5 @@
 # Further Contributions by Xuyang Peng
 
-## Pointwise convergence of multiple ergodic averages along arithmetic progressions of arbitrary length
-
-For every probability-preserving transformation $T$ and every finite tuple of bounded measurable functions, the averages $\frac{1}{N}\sum_{n=1}^N f_1(T^n x)\cdots f_k(T^{kn}x)$ converge almost everywhere as $N$ runs through all positive integers. The result allows noninvertible transformations and arbitrary distinct positive integer speeds.
-
-[PDF, 26 pp.](pointwise-arithmetic-progression-averages.pdf) · [aiXiv](https://aixiv.online/abs/2612.04747)
-
 ## A universal Kähler group
 
 A single smooth complex projective surface with ample canonical bundle has a fundamental group containing every finitely presented group. This proves Kapovich’s subgroup conjecture. The word problem of this fixed group is complete among computably enumerable sets.
