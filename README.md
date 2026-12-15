@@ -6,6 +6,12 @@ The Singer conjecture predicts that all $\ell^2$-Betti numbers of a closed asphe
 
 [PDF, 20 pp.](singer-conjecture.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02336)
 
+## The birational section conjecture over the rational numbers
+
+For every smooth projective geometrically connected curve $X$ over $\mathbb Q$, each continuous section of $G_{\mathbb Q(X)}\to G_{\mathbb Q}$ fixes a unique place above a unique rational point of $X$. In particular, the restriction map splits exactly when $X$ has a rational point.
+
+[PDF, 19 pp.](birational-section-over-q.pdf)
+
 ## Amenable groups are good in four-dimensional topology
 
 Every amenable group is good in the sense of Freedman and Quinn. This extends the topological disc embedding theorem to all amenable fundamental groups. In particular, every compact five-dimensional topological $s$-cobordism with amenable fundamental group is a product.
