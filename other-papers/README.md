@@ -1,5 +1,11 @@
 # Other Papers by Xuyang Peng
 
+## A finitely presented group that is not linear sofic over any field
+
+We construct a single finitely presented group that fails to be linear sofic over every field. It has Kazhdan’s property (T) and three generators of order 53. A rank inequality detects the obstruction in every matrix dimension, with a constant depending only on the characteristic.
+
+[PDF, 16 pp.](linear-soficity.pdf) · [aiXiv](https://aixiv.online/abs/2612.04750)
+
 ## Undecidability of isomorphism for smooth projective varieties
 
 A single smooth projective family over the projective line realizes every computably enumerable equivalence relation by computable reduction to isomorphism of its rational fibres. For any fixed rational fibre, recognizing its isomorphism class is undecidable. The answers agree over the rationals, the algebraic numbers and the complex numbers.
@@ -29,12 +35,6 @@ For every prime $p$, the identity and membership problems for finitely generated
 For each $n\ge 2$, the $n$-th $\ell^2$-Betti numbers of groups of type $F_\infty$ are exactly the von Neumann kernel dimensions of rational group-ring matrices over finitely presented groups. For groups of type $FP_\infty$ over the integers, every nonnegative real occurs.
 
 [PDF, 23 pp.](intrinsic-l2-betti.pdf)
-
-## Asymptotic Foulkes' conjecture in every fixed dimension
-
-Proves Foulkes' multiplicity comparison in each fixed dimension for all sufficiently large outer degrees $a$ and every $b\ge a$.
-
-[PDF, 25 pp.](asymptotic-foulkes-conjecture-in-every-fixed-dimension.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.01518v1) · [Lean 4](https://github.com/Galuisss/foulkes-fixed-dimension-lean)
 
 ## Conservativity of De Morgan Cubical Type Theory in ZFC
 

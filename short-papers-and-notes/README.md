@@ -1,5 +1,11 @@
 # Short Papers and Notes by Xuyang Peng
 
+## Asymptotic Foulkes' conjecture in every fixed dimension
+
+Proves Foulkes' multiplicity comparison in each fixed dimension for all sufficiently large outer degrees $a$ and every $b\ge a$.
+
+[PDF, 25 pp.](asymptotic-foulkes-conjecture-in-every-fixed-dimension.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.01518v1) · [Lean 4](https://github.com/Galuisss/foulkes-fixed-dimension-lean)
+
 ## Zagier’s dilogarithm conjecture and relations among single-valued polylogarithms
 
 Assuming OpenAI’s [period orbit bound](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf) and [étale realization lemma](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf), the five-term relation and oddness under conjugation generate all polynomial relations among Bloch–Wigner dilogarithms at algebraic points, even over the field obtained by adjoining all logarithms of nonzero algebraic numbers to $\overline{\mathbb Q}$. For Zagier’s single-valued polylogarithms in all weights $n\ge2$, the paper gives a terminating algorithm that computes generators of the full ideal. Each generator is a rational linear relation in one weight.
