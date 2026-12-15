@@ -1,5 +1,17 @@
 # Other Papers by Xuyang Peng
 
+## The KPZ fixed point for finite-range asymmetric exclusion
+
+For one-dimensional exclusion with a fixed finite-range jump kernel of nonzero drift whose support generates the integers, the rescaled height field converges in distribution to the KPZ fixed point in the topology of locally uniform convergence in space and time. The result includes Bernoulli initial data at every density strictly between zero and one.
+
+[PDF, 16 pp.](finite-range-kpz.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02452)
+
+## Local lifting does not imply lifting for separable C\*-algebras
+
+A singly generated separable unital $C^*$-algebra has the weak expectation property and the local lifting property but lacks the lifting property, disproving Kirchberg’s Conjecture D. For spatial tensor norms with fixed free generators on the right, two terms give a computable norm and three suffice for undecidability.
+
+[PDF, 22 pp.](kirchberg-lifting-conjecture-d.pdf)
+
 ## A finitely presented group that is not linear sofic over any field
 
 We construct a single finitely presented group that fails to be linear sofic over every field. It has Kazhdan’s property (T) and three generators of order 53. A rank inequality detects the obstruction in every matrix dimension, with a constant depending only on the characteristic.
@@ -41,12 +53,6 @@ For each $n\ge 2$, the $n$-th $\ell^2$-Betti numbers of groups of type $F_\infty
 Proves in ZFC that De Morgan cubical type theory with same-level Glue and face-lattice quantification is conservative over axiomatic HoTT.
 
 [PDF, 45 pp.](conservativity-of-de-morgan-cubical-type-theory.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.01331v2)
-
-## Generalized star height at most two
-
-Every regular language has generalized star height at most two. The proof gives a normal form for the languages iterated by the outer stars.
-
-[PDF, 34 pp.](generalized-star-height-at-most-two.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.01516) · [Lean 4](https://github.com/Galuisss/generalized-star-height-lean)
 
 ---
 

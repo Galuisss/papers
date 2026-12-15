@@ -1,5 +1,11 @@
 # Short Papers and Notes by Xuyang Peng
 
+## Generalized star height at most two
+
+Every regular language has generalized star height at most two. The proof gives a normal form for the languages iterated by the outer stars.
+
+[PDF, 34 pp.](generalized-star-height-at-most-two.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.01516) · [Lean 4](https://github.com/Galuisss/generalized-star-height-lean)
+
 ## Asymptotic Foulkes' conjecture in every fixed dimension
 
 Proves Foulkes' multiplicity comparison in each fixed dimension for all sufficiently large outer degrees $a$ and every $b\ge a$.

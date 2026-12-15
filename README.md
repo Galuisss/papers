@@ -24,6 +24,12 @@ Even when a finite triangulation is known to describe a PL integral homology fou
 
 [PDF, 16 pp.](four-sphere-recognition.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02090)
 
+## Undecidability of smoothability for topological four-manifolds
+
+No algorithm decides whether a closed connected oriented topological four-manifold given by a Freedman–Zuddas certificate admits a smooth structure. The problem remains undecidable even with a fixed odd indefinite intersection form, fixed free abelian first homology and vanishing Kirby–Siebenmann invariant.
+
+[PDF, 13 pp.](topological-four-manifold-smoothability.pdf)
+
 ## Polynomial-time value approximation and near-optimal play in concurrent stochastic games
 
 For finite two-player zero-sum games with simultaneous moves, we approximate the values of long-run average, reachability and parity objectives to within $2^{-b}$ in deterministic time polynomial in the input length and $b$. For long-run average payoffs, both players can implement near-optimal strategies online.
@@ -35,12 +41,6 @@ For finite two-player zero-sum games with simultaneous moves, we approximate the
 We prove Vojta’s inequality with truncated counting for points of bounded degree over function fields of curves in characteristic zero. Both the target and its boundary may vary over the base. The proof gives a uniform bound for logarithmic cotangent subbundles.
 
 [PDF, 30 pp.](truncated-vojta.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02436)
-
-## No effective separation of tractable and NP-hard finite promise CSPs
-
-No computably enumerable set of finite promise CSP templates contains every polynomial-time solvable template and excludes every NP-hard one. The obstruction already occurs with seven relations and a fixed strong structure on 25 elements.
-
-[PDF, 11 pp.](finite-pcsp-inseparability.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02453)
 
 ---
 
