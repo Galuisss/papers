@@ -1,5 +1,23 @@
 # Other Papers by Xuyang Peng
 
+## No finite reversible generating set for multipartite pure-state entanglement
+
+Bell pairs reversibly generate all bipartite pure states under asymptotic local operations and classical communication. For any fixed number of parties greater than two, no finite list suffices at nonnegative rates with vanishing error when local dimensions are finite but unbounded.
+
+[PDF, 21 pp.](no-finite-mregs.pdf) · [aiXiv](https://aixiv.online/abs/2612.04751)
+
+## Undecidability of isomorphism for smooth projective varieties
+
+A single smooth projective family over the projective line realizes every computably enumerable equivalence relation by computable reduction to isomorphism of its rational fibres. For any fixed rational fibre, recognizing its isomorphism class is undecidable. The answers agree over the rationals, the algebraic numbers and the complex numbers.
+
+[PDF, 24 pp.](smooth-projective-isomorphism.pdf) · [aiXiv](https://aixiv.online/abs/2612.04744)
+
+## One-ended Cayley graphs with uniqueness threshold one
+
+We construct a finitely generated, one-ended nonamenable group whose every finite-degree Cayley graph satisfies $p_c < 1 = p_u$ for both Bernoulli bond and site percolation. This answers a question of Benjamini and Schramm and disproves a conjecture of Lyons.
+
+[PDF, 17 pp.](one-ended-percolation.pdf)
+
 ## Entropy spectra and dimension thresholds for computably smooth dynamics
 
 On a fixed closed surface, the topological entropies of computably smooth diffeomorphisms are exactly the nonnegative computable reals. In dimension three and above, every nonnegative upper semicomputable real occurs. For autonomous flows the threshold shifts up by one dimension.
@@ -18,12 +36,6 @@ For each $n\ge 2$, the $n$-th $\ell^2$-Betti numbers of groups of type $F_\infty
 
 [PDF, 23 pp.](intrinsic-l2-betti.pdf)
 
-## Zagier’s dilogarithm conjecture and relations among single-valued polylogarithms
-
-Assuming OpenAI’s [period orbit bound](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf) and [étale realization lemma](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf), the five-term relation and oddness under conjugation generate all polynomial relations among Bloch–Wigner dilogarithms at algebraic points, even over the field obtained by adjoining all logarithms of nonzero algebraic numbers to $\overline{\mathbb Q}$. For Zagier’s single-valued polylogarithms in all weights $n\ge2$, the paper gives a terminating algorithm that computes generators of the full ideal. Each generator is a rational linear relation in one weight.
-
-[PDF, 15 pp.](zagiers-dilogarithm-conjecture-and-relations-among-single-valued-polylogarithms.pdf)
-
 ## Asymptotic Foulkes' conjecture in every fixed dimension
 
 Proves Foulkes' multiplicity comparison in each fixed dimension for all sufficiently large outer degrees $a$ and every $b\ge a$.
@@ -41,12 +53,6 @@ Proves in ZFC that De Morgan cubical type theory with same-level Glue and face-l
 Every regular language has generalized star height at most two. The proof gives a normal form for the languages iterated by the outer stars.
 
 [PDF, 34 pp.](generalized-star-height-at-most-two.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.01516) · [Lean 4](https://github.com/Galuisss/generalized-star-height-lean)
-
-## Collapse and Separation in the System Fω Typability Hierarchy
-
-Every pure λ-term typable in System Fω is typable at order one, as conjectured by Urzyczyn. Requiring a type of the form $A\to A$ restores the entire strict hierarchy.
-
-[PDF, 27 pp.](collapse-and-separation-in-the-system-f-omega-typability-hierarchy.pdf) · [Hexagon](https://hexagonmath.org/2612.01358v1) · [Lean 4](https://github.com/Galuisss/fomega-typability-lean)
 
 ---
 

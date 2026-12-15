@@ -1,5 +1,17 @@
 # Short Papers and Notes by Xuyang Peng
 
+## Zagier’s dilogarithm conjecture and relations among single-valued polylogarithms
+
+Assuming OpenAI’s [period orbit bound](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf) and [étale realization lemma](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf), the five-term relation and oddness under conjugation generate all polynomial relations among Bloch–Wigner dilogarithms at algebraic points, even over the field obtained by adjoining all logarithms of nonzero algebraic numbers to $\overline{\mathbb Q}$. For Zagier’s single-valued polylogarithms in all weights $n\ge2$, the paper gives a terminating algorithm that computes generators of the full ideal. Each generator is a rational linear relation in one weight.
+
+[PDF, 15 pp.](zagiers-dilogarithm-conjecture-and-relations-among-single-valued-polylogarithms.pdf)
+
+## Collapse and Separation in the System Fω Typability Hierarchy
+
+Every pure λ-term typable in System Fω is typable at order one, as conjectured by Urzyczyn. Requiring a type of the form $A\to A$ restores the entire strict hierarchy.
+
+[PDF, 27 pp.](collapse-and-separation-in-the-system-f-omega-typability-hierarchy.pdf) · [Hexagon](https://hexagonmath.org/2612.01358v1) · [Lean 4](https://github.com/Galuisss/fomega-typability-lean)
+
 ## Order completeness of the untyped λ-calculus
 
 Every consistent λ-theory is the exact equational theory of a nontrivially ordered λ-model that can contain any prescribed poset. This answers Selinger’s question on order incompleteness.
