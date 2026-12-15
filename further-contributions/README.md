@@ -12,6 +12,12 @@ We construct a single finitely presented group that fails to be linear sofic ove
 
 [PDF, 16 pp.](linear-soficity.pdf) · [aiXiv](https://aixiv.online/abs/2612.04750)
 
+## The Gell-Mann–Brueckner formula for three-dimensional jellium in the thermodynamic limit
+
+We prove the high-density expansion of the correlation energy of the three-dimensional electron gas through the constant term. We take the thermodynamic limit at each fixed density with the physical Coulomb interaction and two spin states. In Hartree units the energy per electron relative to the filled Fermi sea is $\frac{1-\log 2}{\pi^2}\log r_s+B+o(1)$, where $B$ is the sum of the finite part of the ring integral and second-order exchange.
+
+[PDF, 31 pp.](physical-jellium-correlation-energy.pdf) · [aiXiv](https://aixiv.online/abs/2612.05111)
+
 ## Noncomputability of capacity in classical multiuser channels
 
 No algorithm can approximate the capacity region of every two-receiver broadcast channel to within one bit per use in Hausdorff distance, even for finite alphabets and rational transition probabilities. The same one-bit obstruction holds for relay capacity when the relay observes only independent noise, sum capacity under deterministic one-sided interference, and secrecy capacity for four-state deterministic compound wiretap channels.
