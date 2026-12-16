@@ -35,7 +35,6 @@ For every $g\geq 4$, the mapping class group of a closed orientable surface of g
 No algorithm can approximate the capacity region of every two-receiver broadcast channel to within one bit per use in Hausdorff distance, even for finite alphabets and rational transition probabilities. The same one-bit obstruction holds for relay capacity when the relay observes only independent noise, sum capacity under deterministic one-sided interference, and secrecy capacity for four-state deterministic compound wiretap channels.
 
 [PDF, 26 pp.](multiuser-channel-capacity.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02428)
- · [Hexagon](https://hexagonmath.org/abs/2612.02428)
 
 ---
 
