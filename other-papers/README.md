@@ -72,12 +72,6 @@ For one-dimensional exclusion with a fixed finite-range jump kernel of nonzero d
 
 [PDF, 16 pp.](finite-range-kpz.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02452)
 
-## Local lifting does not imply lifting for separable C\*-algebras
-
-A singly generated separable unital $C^*$-algebra has the weak expectation property and the local lifting property but lacks the lifting property, disproving Kirchberg’s Conjecture D. For spatial tensor norms with fixed free generators on the right, two terms give a computable norm and three suffice for undecidability.
-
-[PDF, 22 pp.](kirchberg-lifting-conjecture-d.pdf)
-
 ## A finitely presented group that is not linear sofic over any field
 
 We construct a single finitely presented group that fails to be linear sofic over every field. It has Kazhdan’s property (T) and three generators of order 53. A rank inequality detects the obstruction in every matrix dimension, with a constant depending only on the characteristic.
