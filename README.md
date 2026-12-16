@@ -1,22 +1,16 @@
 # Selected Papers by Xuyang Peng
 
+## The asymptotic expansion of SU(2) Witten–Reshetikhin–Turaev invariants
+
+For every closed oriented three-manifold, the $\mathrm{SU}(2)$ Witten–Reshetikhin–Turaev invariant admits an all-orders expansion in rational powers of the shifted level and polynomials in its logarithm, with Chern–Simons phases. A graph manifold has leading term $k^4\log k/(4\pi^2)$ in the normalization that assigns one to the three-sphere. Every combination of exponent denominator and logarithmic degree occurs.
+
+[PDF, 81 pp.](wrt-expansion.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02653)
+
 ## A seven-dimensional counterexample to the Singer conjecture
 
 The Singer conjecture predicts that all $\ell^2$-Betti numbers of a closed aspherical manifold of odd dimension vanish. We construct closed orientable aspherical PL seven-manifolds whose third and fourth $\ell^2$-Betti numbers are equal and arbitrarily large. All their other $\ell^2$-Betti numbers vanish.
 
 [PDF, 20 pp.](singer-conjecture.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02336)
-
-## The birational section conjecture over the rational numbers
-
-For every smooth projective geometrically connected curve $X$ over $\mathbb Q$, each continuous section of $G_{\mathbb Q(X)}\to G_{\mathbb Q}$ fixes a unique place above a unique rational point of $X$. In particular, the restriction map splits exactly when $X$ has a rational point.
-
-[PDF, 19 pp.](birational-section-over-q.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02418)
-
-## Amenable groups are good in four-dimensional topology
-
-Every amenable group is good in the sense of Freedman and Quinn. This extends the topological disc embedding theorem to all amenable fundamental groups. In particular, every compact five-dimensional topological $s$-cobordism with amenable fundamental group is a product.
-
-[PDF, 15 pp.](amenable-groups-are-good.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02362)
 
 ## Topological unrecognizability of the four-sphere
 
@@ -24,17 +18,11 @@ Even when a finite triangulation is known to describe a PL integral homology fou
 
 [PDF, 16 pp.](four-sphere-recognition.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02090)
 
-## Undecidability of smoothability for topological four-manifolds
+## Amenable groups are good in four-dimensional topology
 
-No algorithm decides whether a closed connected oriented topological four-manifold given by a Freedman–Zuddas certificate admits a smooth structure. The problem remains undecidable even with a fixed odd indefinite intersection form, fixed free abelian first homology and vanishing Kirby–Siebenmann invariant.
+Every amenable group is good in the sense of Freedman and Quinn. This extends the topological disc embedding theorem to all amenable fundamental groups. In particular, every compact five-dimensional topological $s$-cobordism with amenable fundamental group is a product.
 
-[PDF, 13 pp.](topological-four-manifold-smoothability.pdf)
-
-## Polynomial-time value approximation and near-optimal play in concurrent stochastic games
-
-For finite two-player zero-sum games with simultaneous moves, we approximate the values of long-run average, reachability and parity objectives to within $2^{-b}$ in deterministic time polynomial in the input length and $b$. For long-run average payoffs, both players can implement near-optimal strategies online.
-
-[PDF, 22 pp.](concurrent-stochastic-games.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02437)
+[PDF, 15 pp.](amenable-groups-are-good.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02362)
 
 ---
 
