@@ -48,6 +48,18 @@ The reduction encodes a finite permutation action in the time coordinates of a c
 
 [PDF, 26 pp.](multiuser-channel-capacity.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02428)
 
+## Dini spaces and the range of primitive ideal spaces
+
+We prove that the primitive ideal spaces of separable nuclear $C^*$-algebras are exactly the second-countable, locally quasi-compact, sober $T_0$ spaces. These are also the primitive ideal spaces of all separable $C^*$-algebras. The topological step constructs a continuous open surjection onto each such space $X$ from a locally compact Polish space of dimension at most one. We give a direct operator-algebraic realization that also embeds any separable continuous $X$-algebra into a tight one by a $\mathrm{KK}(X)$-equivalence with an equivariant conditional expectation. The embedding and retraction can intertwine compatible actions of any second-countable locally compact group. The proof realizes maps of ideal lattices by completely positive contractions through commutative AF algebras. At density at most $\aleph_1$ we determine the range of prime ideal spaces and show that any prescribed set of at most $\aleph_1$ points can be made primitive simultaneously.
+
+[PDF, 19 pp.](dini-spaces.pdf)
+
+## A Cantor set in the Dirichlet spectrum of the planar $p$-Laplacian
+
+For every $p<2$ sufficiently close to $2$, we construct a bounded connected planar domain on which the scalar Dirichlet $p$-Laplacian has a Cantor set of eigenvalues strictly between the second and third Krasnoselskii genus levels. The domain can be a disk with countably many closed disks and their single accumulation point removed. The eigenfunctions have two nodal domains and admit a continuous choice in both the energy and uniform norms. At the same fixed exponent, finitely perforated disks with circular boundary components admit arbitrarily many distinct eigenvalues in this gap. We minimize the Rayleigh quotient with two prescribed moments. Small holes near a moving nodal line allow us to split a degenerate critical point into two at different energies. The proof estimates the minimum, its multiplier and a constrained quadratic form separately.
+
+[PDF, 26 pp.](dirichlet-p-laplacian.pdf)
+
 ---
 
 [Selected Papers](../) · [Other Papers](../other-papers/) · [Short Papers and Notes](../short-papers-and-notes/)
