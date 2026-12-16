@@ -14,6 +14,12 @@ We fix a simply connected topological four-manifold $N$ and vary only a triangul
 
 [PDF, 13 pp.](topological-four-manifold-smoothability.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02542)
 
+## Birkhoff sections and quadratic orbit growth for three-dimensional Reeb flows
+
+Every smooth Reeb flow on a closed connected three-manifold admits a Birkhoff section. The section comes from a fibration transverse to the lifted flow up to the boundary of the real oriented blow-up of a periodic link. We show that the number of simple orbits of period at most $T$ is either eventually two or bounded below by $cT^2$ for all large $T$. Every Legendrian knot has infinitely many Reeb chords. The proof uses embedded contact homology at two different scales. A single nonzero $U$-map relation confines any invariant measure obstructing a section to orbits of bounded period. We then increase the transverse area near a finite weighted link approximating the measure. A comparison uniform in the grading makes the resulting volume change incompatible with the ECH volume theorem. The orbit count uses exactness of the return map on an annular cover.
+
+[PDF, 28 pp.](birkhoff-sections.pdf)
+
 ## Polynomial-time value approximation and near-optimal play in concurrent stochastic games
 
 We give a deterministic algorithm for finite two-player zero-sum stochastic games with simultaneous moves and perfect monitoring. It computes the value of the expected lower limit of the average reward at every state to additive error $2^{-b}$ in time polynomial in the binary input length and $b$. The same bound holds for parity objectives. For reachability we also compute stationary $2^{-b}$-optimal strategies for both players, with probabilities given by sparse dyadics. For the average reward we construct strategies that take polynomial time per stage in the input length, $b$ and the logarithm of the stage number. They work both for the infinite game and uniformly over sufficiently long finite horizons.
