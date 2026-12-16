@@ -37,18 +37,6 @@ No algorithm can approximate the capacity region of every two-receiver broadcast
 [PDF, 26 pp.](multiuser-channel-capacity.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02428)
  · [Hexagon](https://hexagonmath.org/abs/2612.02428)
 
-## The truncated Vojta inequality over function fields
-
-We prove Vojta’s inequality with truncated counting for points of bounded degree over function fields of curves in characteristic zero. Both the target and its boundary may vary over the base. The proof gives a uniform bound for logarithmic cotangent subbundles.
-
-[PDF, 30 pp.](truncated-vojta.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02436)
-
-## No effective separation of tractable and NP-hard finite promise CSPs
-
-No computably enumerable set of finite promise CSP templates contains every polynomial-time solvable template and excludes every NP-hard one. The obstruction already occurs with seven relations and a fixed strong structure on 25 elements.
-
-[PDF, 11 pp.](finite-pcsp-inseparability.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02453)
-
 ---
 
 [Selected Papers](../) · [Other Papers](../other-papers/) · [Short Papers and Notes](../short-papers-and-notes/)
