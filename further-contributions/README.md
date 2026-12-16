@@ -22,7 +22,7 @@ For finite two-player zero-sum games with simultaneous moves, we approximate the
 
 For every finite access structure, perfect secret sharing attains the almost-entropic optimum asymptotically. Every feasible normalized almost-entropic vector is a limit of entropy vectors of perfect schemes with a uniform secret. Five participants suffice for general perfect schemes to beat linear ones in maximum share size, and fewer do not.
 
-[PDF, 20 pp.](perfect-secret-sharing.pdf)
+[PDF, 20 pp.](perfect-secret-sharing.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02757)
 
 ## Convex cocompact surface subgroups and hyperbolic surface-by-surface groups
 
