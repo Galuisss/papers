@@ -78,7 +78,7 @@ The Szlenk index of a Banach space cannot increase under a Lipschitz quotient. T
 
 ## Nonorientable four-manifolds with cyclic fundamental group of order two modulo four
 
-For every odd $p>1$, the winding construction of Bais and Torres gives a bijection between homeomorphism classes of closed nonorientable four-manifolds with fundamental groups $C_2$ and $C_{2p}$. This transfers the classification to every Euler characteristic.
+For every odd $p \gt 1$, the winding construction of Bais and Torres gives a bijection between homeomorphism classes of closed nonorientable four-manifolds with fundamental groups $C_2$ and $C_{2p}$. This transfers the classification to every Euler characteristic.
 
 [PDF, 14 pp.](nonorientable-cyclic-four-manifolds.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02937)
 
@@ -90,7 +90,7 @@ On every connected finite cover of a fixed closed irreducible higher-rank locall
 
 ## A Cantor set in the Dirichlet spectrum of the planar $p$-Laplacian
 
-For every $p<2$ sufficiently close to two, a bounded connected planar domain has a Cantor set of Dirichlet $p$-Laplacian eigenvalues strictly between the second and third Krasnoselskii genus levels.
+For every $p \lt 2$ sufficiently close to two, a bounded connected planar domain has a Cantor set of Dirichlet $p$-Laplacian eigenvalues strictly between the second and third Krasnoselskii genus levels.
 
 [PDF, 26 pp.](dirichlet-p-laplacian.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02763)
 

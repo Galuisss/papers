@@ -104,7 +104,7 @@ A single smooth projective family over the projective line realizes every comput
 
 ## One-ended Cayley graphs with uniqueness threshold one
 
-We construct a finitely generated, one-ended nonamenable group whose every finite-degree Cayley graph satisfies $p_c < 1 = p_u$ for both Bernoulli bond and site percolation. This answers a question of Benjamini and Schramm and disproves a conjecture of Lyons.
+We construct a finitely generated, one-ended nonamenable group whose every finite-degree Cayley graph satisfies $p_c \lt 1 = p_u$ for both Bernoulli bond and site percolation. This answers a question of Benjamini and Schramm and disproves a conjecture of Lyons.
 
 [PDF, 17 pp.](one-ended-percolation.pdf)
 
