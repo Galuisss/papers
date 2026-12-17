@@ -1,5 +1,31 @@
 # Selected Papers
 
+## Hitting probabilities and dimensions of contacts for Gaussian fields and stochastic heat systems
+
+We prove that the probability of hitting a bounded Borel set by an $N$-parameter fractional Brownian field of index $H$ in $\mathbb R^d$, on a box with nonempty interior away from zero, is comparable to its capacity of exponent $d-N/H$. This answers Xiao's question on polar sets. At equality the kernel is logarithmic.
+
+For Gaussian fields with directional prediction bounds, we bound the energy of the mean of any random subprobability carried by the graph by a constant times its expected mass. This yields two-sided estimates for general space-time targets and resolves Conjecture 1.7 of Hakiki, Lee and Xiao on point polarity for regularly varying scales. We show that certain unregularized thermal energy infima vanish on every product of uncountable compact sets. We characterize strict Hausdorff and packing dimension tails of contacts and obtain optimal constants for a single Martin capacity in the Brownian case.
+
+For coupled uniformly elliptic stochastic heat systems with bounded Lipschitz coefficients we prove the supercritical capacity upper bound of exponent $d-6$. Conditional density estimates and simultaneous control of predictions on sparse lists of scales give two-sided hitting estimates and inverse-image dimension formulas.
+
+[PDF, 53 pp.](gaussian-hitting.pdf)
+
+## Causal Identification and Faithfulness in Models with Feedback
+
+Given several experiments on a directed mixed graph with feedback, when do they determine a conditional effect? We give a polynomial graphical criterion when each experiment reports the joint law of all variables left free. After exchanging eligible observations for actions, each relevant consolidated district must be recoverable from some single experiment. Different districts may use different experiments. We prove necessity by constructing two models on the original graph that agree in every supplied regime. Overlapping cycles implement inclusion–exclusion, and a private random input prevents the discrepancy from disappearing on conditioning. The criterion holds for positive finite modular models with unrestricted alphabets and, under product overlap, for real models with unique solutions under every intervention.
+
+For observational data this proves completeness of the generalized ID algorithm of Forré and Mooij. On a directed cycle of length at least three with independent errors, a positive binary observational law determines all perfect interventions even with multiple solutions. We also prove the collapsed-graph conjecture of Spirtes using smooth scalar contractions with independent Gaussian errors. We establish typical $\sigma$-faithfulness in total variation for attainable laws and almost sure faithfulness under small smooth perturbations in a class of uniformly invertible Lipschitz equations.
+
+[PDF, 36 pp.](feedback-identification.pdf)
+
+## Divergence and sharp cutoffs for the unitary Lie–Trotter product formula
+
+The unitary Lie–Trotter product formula can fail at every nonzero time for two positive self-adjoint operators with the same operator domain. We construct a pair for which every matrix element between nonzero vectors diverges. The algebraic sum is closed with deficiency indices $(1,1)$. At each nonzero time the strong operator subsequential limits are exactly the evolutions of all its self-adjoint extensions. The same pair has this set of strong limits for every consistent finite splitting with real coefficients. The mechanism is a high spectral phase returning to the low phases in a single step. Integer changes of the step count select the boundary condition at infinity.
+
+We also determine when spectral truncation restores convergence. For two or more factors the universal range is that the sum of the phase cutoffs be strictly less than $2\pi$. This answers two questions of Ichinose. For a common admissible multiplier $\phi$ in the closed lower half of the unit disk, the exact condition is $\lvert 1-\phi(x)\rvert\le Kx\lvert 1+\phi(x)\rvert$ for some finite $K$ and all $x>0$.
+
+[PDF, 22 pp.](unitary-trotter.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.03385)
+
 ## Identification with Continuous Latent Variables — Generic Failure and Recovery through Repeated Measurements
 
 Three conditionally independent measurements can have the same joint law under different strictly increasing latent regressions, even with a known continuous prior, mean calibration and completeness in both directions. We construct a counterexample to Theorem 1 of Hu and Schennach (2008). The observable quotient in its proof has no closed extension. In spaces of entire and smooth models, local nonidentification is generic in the sense of Baire category. With a uniform prior and a binary outcome, a typical model admits a comeager set of nearby responses preserving two moments. The responses identified for every complete proxy pair are exactly the affine curves in the entire class and the fractional linear curves in the smooth class. Under two-proxy completeness, the joint law of a hypothetical repeat indexes all solutions. For ordered continuous measurements and atomless full-support populations, two auxiliary readings per person guarantee identification throughout the class exactly when the main latent law has a square-integrable density relative to the auxiliary law. Otherwise three suffice. If the second proxy allows approximation in every $C^r$ norm, the sharp criterion allows polynomial weighting. With a uniform main prior, a pair restores identification on one comeager set for all auxiliary densities proportional to $|t|^\alpha$, $\alpha\ge0$, even without nontrivial exact bridges. We give strongly consistent estimators and study six applications.
@@ -12,72 +38,55 @@ We prove that for every smooth projective geometrically connected curve $X/\math
 
 [PDF, 19 pp.](birational-section-over-q.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02418)
 
+## Homeomorphism of Polish spaces is a complete $\boldsymbol{\Sigma}^1_2$ equivalence relation
 
-## Mapping degrees to the Heisenberg manifold and undecidability of three-manifold domination
+We prove that homeomorphism of Polish spaces is complete for $\boldsymbol{\Sigma}^{1}_{2}$ equivalence relations under Borel reducibility, answering a question of Ferenczi, Louveau and Rosendal. A single one-dimensional, contractible, uniquely arcwise connected Polish space suffices as the ambient space, and the codes can be taken from a Cantor family of its contractible retracts. More generally, one Borel map simultaneously realizes any $\boldsymbol{\Sigma}^{1}_{2}$ equivalence relation and five $\boldsymbol{\Sigma}^{1}_{2}$ quasi-orders as the existence of a homeomorphism, an embedding onto a retract, a closed embedding, an embedding, a continuous injection and a continuous bijection, subject only to the inclusions between these relations. The proof represents witnesses by integral flows on finite prefix sets. Continuity forces bounded total variation and checks a coanalytic condition on each surviving edge. As an application, topological conjugacy on a compact Boolean group of isometries of a fixed Polish space is a complete $\boldsymbol{\Sigma}^{1}_{2}$ equivalence relation.
 
-Let $Y$ be the circle bundle of Euler number one over the two-torus. The mapping degree sets of closed hyperbolic three-manifolds into $Y$ are exactly the computably enumerable subsets of $\mathbb{Z}$ containing zero and closed under multiplication by squares. One fixed free abelian first homology group suffices. For every $d>0$, deciding whether degree $d$ occurs is computably enumerable complete, even for hyperbolic sources with the same integral cohomology ring and degree sets agreeing away from $d$. This answers Wang's question on $d$-domination. We also construct a single closed hyperbolic three-manifold for which Liu's cumulative count of dominated targets has no infinite computably enumerable subset of its graph. Both undecidability results use classical integer Diophantine representation. The full classification uses in addition Bhargava and Burungale's Diophantine definition of $\mathbb{Z}$ in $\mathbb{Q}$.
+[PDF, 20 pp.](polish-homeomorphism.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.03379)
 
-[PDF, 12 pp.](heisenberg-mapping-degrees.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.03117)
+## Functions of semimartingales and the geometry of quadratic occupation
 
-## Extension and local embedding of CR structures with two positive Levi eigenvalues
+A real-valued Borel function on a finite-dimensional space takes every semimartingale to a semimartingale if and only if it is locally a difference of convex functions. This answers a question of Çinlar, Jacod, Protter and Sharpe and proves the converse asked by Émery and Zheng. Bounded martingales driven by one real Brownian motion suffice, even with volatility of norm zero or one and only deterministic signed sums of the output as tests. With a time variable, the exact condition is that the two spatially convex terms can be chosen nondecreasing and right-continuous in time. We give a common convex control criterion for Banach-valued outputs with the Radon–Nikodým property, and for arbitrary targets on the line.
 
-A smooth formally integrable CR structure of hypersurface type extends locally to a complex structure on one side at every point with at least two positive Levi eigenvalues. The extension is smooth up to the boundary and can be made on a global collar when the condition holds for a global coorientation. We deduce local embeddability in the weakly pseudoconvex case and when there are also at least two negative eigenvalues. In particular every smooth strictly pseudoconvex CR manifold of real dimension five is locally embeddable in $\mathbb{C}^3$. We construct a smooth foliation by five-dimensional CR submanifolds together with simultaneous realizations of the leaves. On each approximate leaf two different exponential weights separate the estimate for the top-degree error from the estimate for a primitive. The same argument gives local parallel frames for flat CR connections in the strictly pseudoconvex five-dimensional case. We also compute the Levi form of the eleven-dimensional example of Rossi and find one eigenvalue of each sign and three zero eigenvalues.
+For a fixed input we characterize preservation by all Banach-valued maps with locally Lipschitz derivative. The terminal matrix of continuous quadratic covariations, distributed over the positions of the process, must agree with an integrable matrix field on Hessians. For Itô processes under power bounds on increments this is equivalent to volatility of rank at most one. In dimension at least two, failure is Baire generic among continuous unit directions driven by one real Brownian motion. The distinction also governs simultaneous dyadic quadratic variation of Lipschitz transforms.
 
-[PDF, 20 pp.](cr-extension.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02899)
+[PDF, 30 pp.](semimartingales.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.03190)
 
-## The Graded Quotients of Wild Ramification and Their Metabelian Realization
+## Level-one cusp motives on smooth projective schemes over the integers
 
-Let $K$ be a complete discretely valued field of residue characteristic $p>0$, with arbitrary residue field. We prove that the refined Swan conductor and the nonlogarithmic characteristic form on the absolute ramification grades of Abbes and Saito are surjective. Every geometric form occurs already in the quotient in which wild inertia is metabelian. Derived length two is optimal. We determine which forms survive after each iteration of the Frattini subgroup of wild inertia. In mixed characteristic the logarithmic grades after $d\ge2$ iterations are preserved in full below $dpv_K(p)/(p-1)$ and vanish at and above this value. We also give an exact tame base change formula for the ordinary groups and determine the least ranks realizing the possible pairs of breaks when the wild image is elementary abelian.
+We construct smooth projective schemes $Y_n$ over $\mathbb{Z}$, of relative dimension $n$, compactifying the moduli of $n$-pointed smooth curves of genus one for $n\ge 5$. For $n\ge6$ the sign projector for relabeling cuts out, on the generic fiber, the level-one part of Scholl's Chow motive of weight $n+1$. In particular, a smooth projective elevenfold over $\mathbb{Z}$ has the two-dimensional representation of Ramanujan's $\Delta$ as its entire odd cohomology. Its complementary relative Chow motive is Tate. More generally we decompose $h(Y_n)$ over $\mathbb{Z}$ into Tate motives and twists of the sign summands for smaller or equal label sets, with rational coefficients. The construction resolves the compactification of Lekili and Polishchuk by blowing up elliptic multiple-point strata in descending order of branch number. Over $\mathbb{Q}$ this resolution records all ways of forgetting down to at least six labels. The resulting projections reduce the intersection pairings of a generating family of correspondences to scalar matrices.
 
-[PDF, 27 pp.](wild-ramification.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02974)
+[PDF, 20 pp.](level-one-cusp-motives.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02926)
+
+## A geometric formula for suprema of decoupled Gaussian chaoses
+
+Given a finite family $T$ of real $m$ by $n$ matrices, we construct a symmetric convex body $K(T)$ whose Euclidean $\gamma_2$ functional is comparable to $\mathbf{E}\max_{t\in T}g^\top t h$ for independent standard Gaussian vectors $g,h$. The construction combines the ellipsoids $(s-t)\mathbb{B}_n$, where $\mathbb{B}_n$ is the Euclidean unit ball, by Minkowski sums, convex hulls and an intersection indexed by admissible partition trees. It gives a single body valid after every linear map on the output space. The proof uses the sublinearity of a conditional Gaussian width to pass from direction-dependent trees to their common intersection. In a span of dimension $r$, at most $5^r$ trees suffice within a factor two in inclusion. Some families of at most $r^2$ rank-one orthogonal projections require exponentially many trees even to estimate the width within a fixed factor. We give finite geometric formulas for mixed moments in every order. A simultaneous row and column reduction gives a deterministic $O(1/\varepsilon)$-factor estimate of the original supremum in $2^{O(|T|^\varepsilon)}$ times a polynomial in the input length, for fixed $0<\varepsilon\le1$.
+
+[PDF, 20 pp.](gaussian-chaos.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.03198)
+
+## Topological unrecognizability of the four-sphere
+
+No algorithm decides whether a triangulated closed four-manifold is homeomorphic to $S^4$, even among PL integral homology four-spheres. In the family we construct, every nontrivial fundamental group contains the same finitely presented group with unsolvable word problem. It follows by connected sum that every closed connected PL four-manifold is topologically unrecognizable.
+
+We perform six circle surgeries on a fixed connected sum of products $S^1\times Y_i$, with $Y_i$ homology three-spheres. Each surgery eliminates a circle generator and forces a prescribed word to centralize an entire three-manifold group. We choose inner automorphisms of coprime periods so that a single product of commutators enforces a graph of commutations. To realize an undecidable problem on this graph we construct a two-generator group with two prescribed commutator relators and one further relation. The last relation identifies copies of a subgroup with undecidable membership while forcing the direct products in which the subgroup lies.
+
+[PDF, 16 pp.](four-sphere-recognition.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02090)
+
+## Noise Testing and Binary PAC Learning under Arbitrary Families of Marginals
+
+How much easier is it to detect irreducible noise than to learn a classifier? Fix any binary concept class and any family of feature distributions. We characterize improper PAC learnability by the existence, at every positive noise level, of tests separating realizable examples from all laws with at least that much Bayes error. The critical noise level equals the asymptotic minimax error. It is also half the supremal mass on which a mixture of realizable models can hide the replacement of the true labels by independent fair bits, even when the replaced positions are disclosed.
+
+For a test of length $k$ with paired advantage $\gamma$ against disclosed replacement on any mass at least $a$, the worst-case sample cost of learning to error $a/2$ at fixed confidence is $\Theta(ak^2\log(\mathrm e/a)/\gamma^2)$ for $0<a\le 1/8$, $ka\ge 1$ and sufficiently small $\gamma$. The lower bound holds even for error $2a$. For ordinary noise tests, if the learning sample complexity has exponent $\alpha\ge 1$, the possible testing exponents fill exactly the interval $[(1+\alpha)/2,\alpha]$. A local reduction removes the logarithm at every positive power rate.
+
+We also convert a length-$k$ test of advantage $\gamma$ for correlation at least $\beta\in(0,1)$ against fair labels into an agnostic learner with excess error $\beta/2$ using $O(k^2/((1-\beta)^2\gamma^2))$ samples. The proof bounds the cumulative predictive value of the other observations in a test. It gives further bounds for multi-sample outcome indistinguishability.
+
+[PDF, 31 pp.](testing-and-learning.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.03203)
 
 ## Birkhoff sections and quadratic orbit growth for three-dimensional Reeb flows
 
 Every smooth Reeb flow on a closed connected three-manifold admits a Birkhoff section. The section comes from a fibration transverse to the lifted flow up to the boundary of the real oriented blow-up of a periodic link. We show that the number of simple orbits of period at most $T$ is either eventually two or bounded below by $cT^2$ for all large $T$. Every Legendrian knot has infinitely many Reeb chords. The proof uses embedded contact homology at two different scales. A single nonzero $U$-map relation confines any invariant measure obstructing a section to orbits of bounded period. We then increase the transverse area near a finite weighted link approximating the measure. A comparison uniform in the grading makes the resulting volume change incompatible with the ECH volume theorem. The orbit count uses exactness of the return map on an annular cover.
 
 [PDF, 28 pp.](birkhoff-sections.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02761)
-
-## The range of the fundamental group for II₁ factors and orbit relations
-
-We prove that the fundamental groups of separable $\mathrm{II}_1$ factors are exactly the Polishable Borel subgroups of the positive reals. The same characterization holds for ergodic probability measure preserving equivalence relations with countable classes. One countable group suffices for both realizations simultaneously, by free ergodic actions. In a Borel family of actions, we prescribe all amplification parameters between pairs of factors and between their orbit relations by an isometry test on Hilbertian spaces. At every fixed fundamental group, isomorphism of arbitrary separable $\mathrm{II}_1$ factors reduces Borelly to stable isomorphism within the family. For each fixed $a>0$ different from one, membership of $a$ in the fundamental group is complete analytic, even along a family with only two possible fundamental groups, both countable.
-
-[PDF, 21 pp.](ii1-fundamental-groups.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02784)
-
-## Finite-time BV blowup from smooth data in a two-component vanishing-viscosity limit
-
-We construct a smooth strictly hyperbolic system of two conservation laws on the line, with two genuinely nonlinear fields and a globally strictly convex entropy. From fixed smooth compactly supported data, the solutions with viscosity $\varepsilon I$ remain uniformly bounded and converge strongly as $\varepsilon\downarrow0$. The limit first develops a shock and later loses spatial bounded variation at an isolated time $T$. On either side of $T$ its variation is $C\log\log(1/|t-T|)+O(1)$. The same law holds for the viscous solutions with $|t-T|$ replaced by $`\max\{|t-T|,\varepsilon\}`$, uniformly up to and across $T$. Two monotone incident waves determine the oscillatory trace emitted by the shock. The speed of this trace approaches the shock speed while the two characteristic speeds at every state stay uniformly separated. For the same data, one strictly convex entropy inequality forces every bounded weak solution to have unbounded spatial variation in the sense of essential supremum in time. It gives uniqueness if the first component has strong traces. A second, scalar entropy inequality gives uniqueness in the full bounded class.
-
-[PDF, 57 pp.](convex-entropy-bv-blowup.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.03116)
-
-## Finitary isomorphisms of Markov shifts with finite expected coding time
-
-We prove the Good Finitary Conjecture for finite-state Markov shifts. For irreducible chains the Perron root function of the entrywise powers and the subgroup generated by the lengths and log weights of closed walks classify isomorphism with finite expected coding time in both directions. Whenever the data agree, both codes can be chosen to have magic words and exponentially decaying coding tails. We construct matching prefix codes of return paths. Their existence rests on coefficientwise positivity of two quotients of path-counting series, including at weights close to the boundary of the cycle-mean polytope. We also classify equivariant codes for finite group actions normalized by the shift and common magic word codes for families of Markov measures. For real-analytic families on fixed graphs, pointwise existence on a positive-measure parameter set gives one code on the whole connected domain. Finally, two irreducible shifts of finite type are Markov equivalent in Tuncel's sense exactly when their ordered cohomology groups are isomorphic with order unit.
-
-[PDF, 23 pp.](markov-finitary.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.03017)
-
-## Exponential Separation, Local Spectral Gap and the Stuck–Zimmer Conjecture
-
-Let $\Delta$ be a countable dense subgroup of a connected center-free simple real Lie group. Assume that for every finite symmetric $S\subset\Delta$ there is $D>0$ such that each nonidentity element represented by a word of length $n$ in $S$ has distance at least $e^{-Dn}$ from the identity in the adjoint embedding. We prove local spectral gap for the translation action. The main estimate gives exponential escape from shrinking neighborhoods of all proper closed connected subgroups, with a common rate for walks of arbitrarily small support. We pass to a tuple of subspaces on which the orbit map has injective differential. For compact simple groups a single return estimate at the identity characterizes spectral gap for symmetric adapted measures. Combining the local gap theorem with results of Machado and Yifrach proves the Stuck–Zimmer dichotomy for connected semisimple real Lie groups of real rank at least two with finite center and no compact factors.
-
-[PDF, 13 pp.](exponential-separation.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.03170)
-
-## Undecidability of smoothability for topological four-manifolds
-
-No algorithm decides whether a closed connected oriented topological four-manifold given by a Freedman–Zuddas certificate admits a smooth structure. This answers Question 1.6 of Bastl et al. The problem remains undecidable for a fixed odd indefinite integral intersection form, fixed free abelian first homology and vanishing Kirby–Siebenmann invariant.
-
-We fix a simply connected topological four-manifold $N$ and vary only a triangulated smooth summand $A$ in $`N \mathbin{\#} A`$. A single circle surgery on a spin manifold produces $A$. When the circle is nullhomotopic, the surgery splits off an odd summand that makes $N$ smoothable after connected sum. When the circle maps to a central involution in a finite quotient, one change of spin structure corrects all lifted framings in a finite cover. Furuta's inequality then obstructs smoothability. We construct a finite presentation in which these two cases are recursively inseparable.
-
-[PDF, 13 pp.](topological-four-manifold-smoothability.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02542)
-
-
-## Polynomial-time value approximation and near-optimal play in concurrent stochastic games
-
-We give a deterministic algorithm for finite two-player zero-sum stochastic games with simultaneous moves and perfect monitoring. It computes the value of the expected lower limit of the average reward at every state to additive error $2^{-b}$ in time polynomial in the binary input length and $b$. The same bound holds for parity objectives. For reachability we also compute stationary $2^{-b}$-optimal strategies for both players, with probabilities given by sparse dyadics. For the average reward we construct strategies that take polynomial time per stage in the input length, $b$ and the logarithm of the stage number. They work both for the infinite game and uniformly over sufficiently long finite horizons.
-
-The main step is to approximate discounted values with polynomial dependence on the bit length of the exponent $E$ when the current reward has weight $2^{-E}$. We extend extremal price search to sparse binary demands. One search compares the state values through relatively rounded gaps. A second search rescales each local matrix game so that ordinary rational linear programs suffice. To construct strategies we restrict one action probability at a time, then use approximate discounted strategies on adaptive blocks of play.
-
-[PDF, 22 pp.](concurrent-stochastic-games.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02437)
-
 
 ---
 
