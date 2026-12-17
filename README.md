@@ -15,7 +15,9 @@ Let $\Gamma$ be a center-free lattice in a semisimple group $G$ over local field
 
 A fourth Schatten norm estimate for centered fiber inner products gives the extension, a central decomposition and an isomorphism of ideals of the full group $C^*$-algebras. We obtain character rigidity for single arithmetic blocks and a common gap for permutation representations off the invariant vectors. For lattices with dense complementary projections in connected semisimple real Lie groups of real rank at least two with finite center and no compact factors, one extending summand accounts for all ordinary unitary cohomology below the real rank.
 
-[PDF, 63 pp.](lattice-spectral-transfer.pdf)
+[PDF, 63 pp.](lattice-spectral-transfer.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.03169)
+
+Related papers on [local spectral gap and the Stuck–Zimmer conjecture](further-contributions/exponential-separation.pdf) and [integral expansion and waist inequalities](other-papers/integral-expansion.pdf).
 
 ## A seven-dimensional counterexample to the Singer conjecture
 

@@ -4,7 +4,7 @@
 
 The Szlenk index of a Banach space cannot increase under a Lipschitz quotient. The result holds without separability assumptions and includes a scale-by-scale comparison for the convex Szlenk index.
 
-[PDF, 13 pp.](lipschitz-szlenk.pdf)
+[PDF, 13 pp.](lipschitz-szlenk.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.03125)
 
 ## Nonorientable four-manifolds with cyclic fundamental group of order two modulo four
 
@@ -16,7 +16,7 @@ For every odd $p>1$, the winding construction of Bais and Torres gives a bijecti
 
 On every connected finite cover of a fixed closed irreducible higher-rank locally symmetric space of noncompact type, every continuous map to the plane has a fiber whose codimension-two Hausdorff content at a fixed scale is at least a constant times the volume of the cover.
 
-[PDF, 28 pp.](integral-expansion.pdf)
+[PDF, 28 pp.](integral-expansion.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.03171)
 
 ## A Cantor set in the Dirichlet spectrum of the planar $p$-Laplacian
 
@@ -28,8 +28,7 @@ For every $p<2$ sufficiently close to two, a bounded connected planar domain has
 
 The primitive ideal spaces of separable nuclear $C^*$-algebras are exactly the second-countable, locally quasi-compact, sober $T_0$ spaces. The same characterization holds for all separable $C^*$-algebras.
 
-[PDF, 19 pp.](dini-spaces.pdf)
- · [Hexagon](https://hexagonmath.org/abs/2612.02764)
+[PDF, 19 pp.](dini-spaces.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02764)
 
 ## Perfect secret sharing at the almost-entropic optimum
 

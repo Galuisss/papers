@@ -4,7 +4,7 @@
 
 Three conditionally independent measurements can have the same joint law under different strictly increasing latent regressions, even with a known continuous prior, mean calibration and completeness in both directions. We construct a counterexample to Theorem 1 of Hu and Schennach (2008). The observable quotient in its proof has no closed extension. In spaces of entire and smooth models, local nonidentification is generic in the sense of Baire category. With a uniform prior and a binary outcome, a typical model admits a comeager set of nearby responses preserving two moments. The responses identified for every complete proxy pair are exactly the affine curves in the entire class and the fractional linear curves in the smooth class. Under two-proxy completeness, the joint law of a hypothetical repeat indexes all solutions. For ordered continuous measurements and atomless full-support populations, two auxiliary readings per person guarantee identification throughout the class exactly when the main latent law has a square-integrable density relative to the auxiliary law. Otherwise three suffice. If the second proxy allows approximation in every $C^r$ norm, the sharp criterion allows polynomial weighting. With a uniform main prior, a pair restores identification on one comeager set for all auxiliary densities proportional to $|t|^\alpha$, $\alpha\ge0$, even without nontrivial exact bridges. We give strongly consistent estimators and study six applications.
 
-[PDF, 66 pp.](continuous-latent-identification.pdf)
+[PDF, 66 pp.](continuous-latent-identification.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.03162)
 
 ## The birational section conjecture over the rational numbers
 
@@ -17,7 +17,7 @@ We prove that for every smooth projective geometrically connected curve $X/\math
 
 Let $Y$ be the circle bundle of Euler number one over the two-torus. The mapping degree sets of closed hyperbolic three-manifolds into $Y$ are exactly the computably enumerable subsets of $\mathbb{Z}$ containing zero and closed under multiplication by squares. One fixed free abelian first homology group suffices. For every $d>0$, deciding whether degree $d$ occurs is computably enumerable complete, even for hyperbolic sources with the same integral cohomology ring and degree sets agreeing away from $d$. This answers Wang's question on $d$-domination. We also construct a single closed hyperbolic three-manifold for which Liu's cumulative count of dominated targets has no infinite computably enumerable subset of its graph. Both undecidability results use classical integer Diophantine representation. The full classification uses in addition Bhargava and Burungale's Diophantine definition of $\mathbb{Z}$ in $\mathbb{Q}$.
 
-[PDF, 12 pp.](heisenberg-mapping-degrees.pdf)
+[PDF, 12 pp.](heisenberg-mapping-degrees.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.03117)
 
 ## Extension and local embedding of CR structures with two positive Levi eigenvalues
 
@@ -35,8 +35,7 @@ Let $K$ be a complete discretely valued field of residue characteristic $p>0$, w
 
 Every smooth Reeb flow on a closed connected three-manifold admits a Birkhoff section. The section comes from a fibration transverse to the lifted flow up to the boundary of the real oriented blow-up of a periodic link. We show that the number of simple orbits of period at most $T$ is either eventually two or bounded below by $cT^2$ for all large $T$. Every Legendrian knot has infinitely many Reeb chords. The proof uses embedded contact homology at two different scales. A single nonzero $U$-map relation confines any invariant measure obstructing a section to orbits of bounded period. We then increase the transverse area near a finite weighted link approximating the measure. A comparison uniform in the grading makes the resulting volume change incompatible with the ECH volume theorem. The orbit count uses exactness of the return map on an annular cover.
 
-[PDF, 28 pp.](birkhoff-sections.pdf)
- · [Hexagon](https://hexagonmath.org/abs/2612.02761)
+[PDF, 28 pp.](birkhoff-sections.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02761)
 
 ## The range of the fundamental group for II₁ factors and orbit relations
 
@@ -48,7 +47,7 @@ We prove that the fundamental groups of separable $\mathrm{II}_1$ factors are ex
 
 We construct a smooth strictly hyperbolic system of two conservation laws on the line, with two genuinely nonlinear fields and a globally strictly convex entropy. From fixed smooth compactly supported data, the solutions with viscosity $\varepsilon I$ remain uniformly bounded and converge strongly as $\varepsilon\downarrow0$. The limit first develops a shock and later loses spatial bounded variation at an isolated time $T$. On either side of $T$ its variation is $C\log\log(1/|t-T|)+O(1)$. The same law holds for the viscous solutions with $|t-T|$ replaced by $`\max\{|t-T|,\varepsilon\}`$, uniformly up to and across $T$. Two monotone incident waves determine the oscillatory trace emitted by the shock. The speed of this trace approaches the shock speed while the two characteristic speeds at every state stay uniformly separated. For the same data, one strictly convex entropy inequality forces every bounded weak solution to have unbounded spatial variation in the sense of essential supremum in time. It gives uniqueness if the first component has strong traces. A second, scalar entropy inequality gives uniqueness in the full bounded class.
 
-[PDF, 57 pp.](convex-entropy-bv-blowup.pdf)
+[PDF, 57 pp.](convex-entropy-bv-blowup.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.03116)
 
 ## Finitary isomorphisms of Markov shifts with finite expected coding time
 
@@ -60,7 +59,7 @@ We prove the Good Finitary Conjecture for finite-state Markov shifts. For irredu
 
 Let $\Delta$ be a countable dense subgroup of a connected center-free simple real Lie group. Assume that for every finite symmetric $S\subset\Delta$ there is $D>0$ such that each nonidentity element represented by a word of length $n$ in $S$ has distance at least $e^{-Dn}$ from the identity in the adjoint embedding. We prove local spectral gap for the translation action. The main estimate gives exponential escape from shrinking neighborhoods of all proper closed connected subgroups, with a common rate for walks of arbitrarily small support. We pass to a tuple of subspaces on which the orbit map has injective differential. For compact simple groups a single return estimate at the identity characterizes spectral gap for symmetric adapted measures. Combining the local gap theorem with results of Machado and Yifrach proves the Stuck–Zimmer dichotomy for connected semisimple real Lie groups of real rank at least two with finite center and no compact factors.
 
-[PDF, 13 pp.](exponential-separation.pdf)
+[PDF, 13 pp.](exponential-separation.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.03170)
 
 ## Undecidability of smoothability for topological four-manifolds
 

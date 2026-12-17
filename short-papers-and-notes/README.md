@@ -4,7 +4,7 @@
 
 A single smooth complex projective surface with ample canonical bundle has a fundamental group containing every finitely presented group. This proves Kapovich’s subgroup conjecture. The word problem of this fixed group is complete among computably enumerable sets.
 
-[PDF, 25 pp.](universal-kahler-surface-group.pdf)
+[PDF, 25 pp.](universal-kahler-surface-group.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02782)
 
 
 ## Nonpolyhedrality of the quantum entropy cone
