@@ -1,10 +1,66 @@
 # Further Contributions by Xuyang Peng
 
+## Identification with Continuous Latent Variables — Generic Failure and Recovery through Repeated Measurements
+
+Three conditionally independent measurements can have the same joint law under different strictly increasing latent regressions, even with a known continuous prior, mean calibration and completeness in both directions. We construct a counterexample to Theorem 1 of Hu and Schennach (2008). The observable quotient in its proof has no closed extension. In spaces of entire and smooth models, local nonidentification is generic in the sense of Baire category. With a uniform prior and a binary outcome, a typical model admits a comeager set of nearby responses preserving two moments. The responses identified for every complete proxy pair are exactly the affine curves in the entire class and the fractional linear curves in the smooth class. Under two-proxy completeness, the joint law of a hypothetical repeat indexes all solutions. For ordered continuous measurements and atomless full-support populations, two auxiliary readings per person guarantee identification throughout the class exactly when the main latent law has a square-integrable density relative to the auxiliary law. Otherwise three suffice. If the second proxy allows approximation in every $C^r$ norm, the sharp criterion allows polynomial weighting. With a uniform main prior, a pair restores identification on one comeager set for all auxiliary densities proportional to $|t|^\alpha$, $\alpha\ge0$, even without nontrivial exact bridges. We give strongly consistent estimators and study six applications.
+
+[PDF, 66 pp.](continuous-latent-identification.pdf)
+
 ## The birational section conjecture over the rational numbers
 
 We prove that for every smooth projective geometrically connected curve $X/\mathbb{Q}$, each continuous section of $G_{\mathbb{Q}(X)}\to G_{\mathbb{Q}}$ stabilizes a unique place above a rational point of $X$. We reduce the problem to showing that the local points of a section on the projective line belong to the finite adelic points of a single norm-one torus. We construct two such tori using CM divisors on a rational quotient of the Shimura curve of discriminant six. Compactness gives finite ramification for a two-dimensional representation, and the absence of real points on the covering conic gives oddness. Modularity supplies an abelian variety whose geometric endomorphism algebra guides the choice of divisor. A uniform bound on the conductor of a central order shows that the local points reduce into this divisor at only finitely many primes. Serre–Tate theory shows that they lie off the divisor at every prime, including the exceptional ones.
 
 [PDF, 19 pp.](birational-section-over-q.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02418)
+
+
+## Mapping degrees to the Heisenberg manifold and undecidability of three-manifold domination
+
+Let $Y$ be the circle bundle of Euler number one over the two-torus. The mapping degree sets of closed hyperbolic three-manifolds into $Y$ are exactly the computably enumerable subsets of $\mathbb{Z}$ containing zero and closed under multiplication by squares. One fixed free abelian first homology group suffices. For every $d>0$, deciding whether degree $d$ occurs is computably enumerable complete, even for hyperbolic sources with the same integral cohomology ring and degree sets agreeing away from $d$. This answers Wang's question on $d$-domination. We also construct a single closed hyperbolic three-manifold for which Liu's cumulative count of dominated targets has no infinite computably enumerable subset of its graph. Both undecidability results use classical integer Diophantine representation. The full classification uses in addition Bhargava and Burungale's Diophantine definition of $\mathbb{Z}$ in $\mathbb{Q}$.
+
+[PDF, 12 pp.](heisenberg-mapping-degrees.pdf)
+
+## Extension and local embedding of CR structures with two positive Levi eigenvalues
+
+A smooth formally integrable CR structure of hypersurface type extends locally to a complex structure on one side at every point with at least two positive Levi eigenvalues. The extension is smooth up to the boundary and can be made on a global collar when the condition holds for a global coorientation. We deduce local embeddability in the weakly pseudoconvex case and when there are also at least two negative eigenvalues. In particular every smooth strictly pseudoconvex CR manifold of real dimension five is locally embeddable in $\mathbb{C}^3$. We construct a smooth foliation by five-dimensional CR submanifolds together with simultaneous realizations of the leaves. On each approximate leaf two different exponential weights separate the estimate for the top-degree error from the estimate for a primitive. The same argument gives local parallel frames for flat CR connections in the strictly pseudoconvex five-dimensional case. We also compute the Levi form of the eleven-dimensional example of Rossi and find one eigenvalue of each sign and three zero eigenvalues.
+
+[PDF, 20 pp.](cr-extension.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02899)
+
+## The Graded Quotients of Wild Ramification and Their Metabelian Realization
+
+Let $K$ be a complete discretely valued field of residue characteristic $p>0$, with arbitrary residue field. We prove that the refined Swan conductor and the nonlogarithmic characteristic form on the absolute ramification grades of Abbes and Saito are surjective. Every geometric form occurs already in the quotient in which wild inertia is metabelian. Derived length two is optimal. We determine which forms survive after each iteration of the Frattini subgroup of wild inertia. In mixed characteristic the logarithmic grades after $d\ge2$ iterations are preserved in full below $dpv_K(p)/(p-1)$ and vanish at and above this value. We also give an exact tame base change formula for the ordinary groups and determine the least ranks realizing the possible pairs of breaks when the wild image is elementary abelian.
+
+[PDF, 27 pp.](wild-ramification.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02974)
+
+## Birkhoff sections and quadratic orbit growth for three-dimensional Reeb flows
+
+Every smooth Reeb flow on a closed connected three-manifold admits a Birkhoff section. The section comes from a fibration transverse to the lifted flow up to the boundary of the real oriented blow-up of a periodic link. We show that the number of simple orbits of period at most $T$ is either eventually two or bounded below by $cT^2$ for all large $T$. Every Legendrian knot has infinitely many Reeb chords. The proof uses embedded contact homology at two different scales. A single nonzero $U$-map relation confines any invariant measure obstructing a section to orbits of bounded period. We then increase the transverse area near a finite weighted link approximating the measure. A comparison uniform in the grading makes the resulting volume change incompatible with the ECH volume theorem. The orbit count uses exactness of the return map on an annular cover.
+
+[PDF, 28 pp.](birkhoff-sections.pdf)
+ · [Hexagon](https://hexagonmath.org/abs/2612.02761)
+
+## The range of the fundamental group for II₁ factors and orbit relations
+
+We prove that the fundamental groups of separable $\mathrm{II}_1$ factors are exactly the Polishable Borel subgroups of the positive reals. The same characterization holds for ergodic probability measure preserving equivalence relations with countable classes. One countable group suffices for both realizations simultaneously, by free ergodic actions. In a Borel family of actions, we prescribe all amplification parameters between pairs of factors and between their orbit relations by an isometry test on Hilbertian spaces. At every fixed fundamental group, isomorphism of arbitrary separable $\mathrm{II}_1$ factors reduces Borelly to stable isomorphism within the family. For each fixed $a>0$ different from one, membership of $a$ in the fundamental group is complete analytic, even along a family with only two possible fundamental groups, both countable.
+
+[PDF, 21 pp.](ii1-fundamental-groups.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02784)
+
+## Finite-time BV blowup from smooth data in a two-component vanishing-viscosity limit
+
+We construct a smooth strictly hyperbolic system of two conservation laws on the line, with two genuinely nonlinear fields and a globally strictly convex entropy. From fixed smooth compactly supported data, the solutions with viscosity $\varepsilon I$ remain uniformly bounded and converge strongly as $\varepsilon\downarrow0$. The limit first develops a shock and later loses spatial bounded variation at an isolated time $T$. On either side of $T$ its variation is $C\log\log(1/|t-T|)+O(1)$. The same law holds for the viscous solutions with $|t-T|$ replaced by $`\max\{|t-T|,\varepsilon\}`$, uniformly up to and across $T$. Two monotone incident waves determine the oscillatory trace emitted by the shock. The speed of this trace approaches the shock speed while the two characteristic speeds at every state stay uniformly separated. For the same data, one strictly convex entropy inequality forces every bounded weak solution to have unbounded spatial variation in the sense of essential supremum in time. It gives uniqueness if the first component has strong traces. A second, scalar entropy inequality gives uniqueness in the full bounded class.
+
+[PDF, 57 pp.](convex-entropy-bv-blowup.pdf)
+
+## Finitary isomorphisms of Markov shifts with finite expected coding time
+
+We prove the Good Finitary Conjecture for finite-state Markov shifts. For irreducible chains the Perron root function of the entrywise powers and the subgroup generated by the lengths and log weights of closed walks classify isomorphism with finite expected coding time in both directions. Whenever the data agree, both codes can be chosen to have magic words and exponentially decaying coding tails. We construct matching prefix codes of return paths. Their existence rests on coefficientwise positivity of two quotients of path-counting series, including at weights close to the boundary of the cycle-mean polytope. We also classify equivariant codes for finite group actions normalized by the shift and common magic word codes for families of Markov measures. For real-analytic families on fixed graphs, pointwise existence on a positive-measure parameter set gives one code on the whole connected domain. Finally, two irreducible shifts of finite type are Markov equivalent in Tuncel's sense exactly when their ordered cohomology groups are isomorphic with order unit.
+
+[PDF, 23 pp.](markov-finitary.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.03017)
+
+## Exponential Separation, Local Spectral Gap and the Stuck–Zimmer Conjecture
+
+Let $\Delta$ be a countable dense subgroup of a connected center-free simple real Lie group. Assume that for every finite symmetric $S\subset\Delta$ there is $D>0$ such that each nonidentity element represented by a word of length $n$ in $S$ has distance at least $e^{-Dn}$ from the identity in the adjoint embedding. We prove local spectral gap for the translation action. The main estimate gives exponential escape from shrinking neighborhoods of all proper closed connected subgroups, with a common rate for walks of arbitrarily small support. We pass to a tuple of subspaces on which the orbit map has injective differential. For compact simple groups a single return estimate at the identity characterizes spectral gap for symmetric adapted measures. Combining the local gap theorem with results of Machado and Yifrach proves the Stuck–Zimmer dichotomy for connected semisimple real Lie groups of real rank at least two with finite center and no compact factors.
+
+[PDF, 13 pp.](exponential-separation.pdf)
 
 ## Undecidability of smoothability for topological four-manifolds
 
@@ -14,11 +70,6 @@ We fix a simply connected topological four-manifold $N$ and vary only a triangul
 
 [PDF, 13 pp.](topological-four-manifold-smoothability.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02542)
 
-## Birkhoff sections and quadratic orbit growth for three-dimensional Reeb flows
-
-Every smooth Reeb flow on a closed connected three-manifold admits a Birkhoff section. The section comes from a fibration transverse to the lifted flow up to the boundary of the real oriented blow-up of a periodic link. We show that the number of simple orbits of period at most $T$ is either eventually two or bounded below by $cT^2$ for all large $T$. Every Legendrian knot has infinitely many Reeb chords. The proof uses embedded contact homology at two different scales. A single nonzero $U$-map relation confines any invariant measure obstructing a section to orbits of bounded period. We then increase the transverse area near a finite weighted link approximating the measure. A comparison uniform in the grading makes the resulting volume change incompatible with the ECH volume theorem. The orbit count uses exactness of the return map on an annular cover.
-
-[PDF, 28 pp.](birkhoff-sections.pdf)
 
 ## Polynomial-time value approximation and near-optimal play in concurrent stochastic games
 
@@ -28,37 +79,6 @@ The main step is to approximate discounted values with polynomial dependence on 
 
 [PDF, 22 pp.](concurrent-stochastic-games.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02437)
 
-## Perfect secret sharing at the almost-entropic optimum
-
-Can vanishing relative leakage and reconstruction uncertainty reduce the asymptotic cost of secret sharing? We prove that the answer is no for every finite access structure. Every almost-entropic vector with unit secret entropy satisfying the recovery and privacy equations is a limit of normalized entropy vectors of perfect schemes. The secret can be uniform, and log support sizes converge to the same vector. The main step is to color a block of a finite source and change its atom probabilities by exponentially small relative amounts. The color becomes exactly uniform and independent of each of several observations, with every observation law preserved. We prove this by bounding the absolute row sums of a projection onto a sum of tensor powers. One unconditional information inequality certifies the optimal rate. Five participants are necessary and sufficient for a strict improvement over linear schemes in maximum share size. We give a nine-participant example of the duality separation that Kapre proved on 175 participants. One structure has unattained supremal rate one and its dual has rate at most $335/336$.
-
-[PDF, 20 pp.](perfect-secret-sharing.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02757)
-
-## Convex cocompact surface subgroups and hyperbolic surface-by-surface groups
-
-For every $g\ge 4$ the mapping class group of a closed surface of genus $g$ contains a convex cocompact closed surface subgroup. Consequently there are word-hyperbolic extensions of closed surface groups by closed surface groups. We prove that the Kent–Leininger representation of the figure-eight knot group is convex cocompact on every finitely generated subgroup without parabolics. More generally, for a hyperbolic once-punctured torus bundle we prove a criterion for lifts of the Birman representation through forgetful maps. We use the Cannon–Thurston map to associate geodesics in hyperbolic three-space to simple chords of the fiber. When such a geodesic lies in the convex hull of the subgroup, each endpoint is fixed by a loxodromic element of the subgroup. Acylindricity and a planar estimate for polygons then let us sum the progress made on individual subintervals in the curve graph. We also construct one-ended convex cocompact amalgams. The Kent–Leininger surface bundles have signature zero and admit no complex structure on any finite cover.
-
-[PDF, 20 pp.](hyperbolic-surface-by-surface.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02643)
-
-## Noncomputability of capacity in classical multiuser channels
-
-No algorithm can approximate the capacity region of a two-receiver discrete memoryless broadcast channel to within one bit per use in Hausdorff distance. Consequently there is no computable bound on the number of states needed in the stationary characterization of Salek and Smith for a prescribed accuracy. The same one-bit obstruction holds for the capacity of a strictly causal relay channel whose relay observes only independent noise, the sum capacity of a deterministic one-sided interference channel and the secrecy capacity of a four-state deterministic compound wiretap channel. All alphabets are finite and all transition probabilities are rational.
-
-The reduction encodes a finite permutation action in the time coordinates of a code. In the broadcast problem one encoder controls both the data and the positions the channel reads. We split a public tag into two shares, each indexing a different part of an auxiliary array. Varying one share while holding the other fixed lets us isolate the information carried by the primary selections. We then use description lengths to recover a common permutation even when the selected positions depend on the data. For relaying, we arrange that every tested word has zero net delay, so a strictly causal relay can implement the action.
-
-[PDF, 26 pp.](multiuser-channel-capacity.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02428)
-
-## Dini spaces and the range of primitive ideal spaces
-
-We prove that the primitive ideal spaces of separable nuclear $C^*$-algebras are exactly the second-countable, locally quasi-compact, sober $T_0$ spaces. These are also the primitive ideal spaces of all separable $C^*$-algebras. The topological step constructs a continuous open surjection onto each such space $X$ from a locally compact Polish space of dimension at most one. We give a direct operator-algebraic realization that also embeds any separable continuous $X$-algebra into a tight one by a $\mathrm{KK}(X)$-equivalence with an equivariant conditional expectation. The embedding and retraction can intertwine compatible actions of any second-countable locally compact group. The proof realizes maps of ideal lattices by completely positive contractions through commutative AF algebras. At density at most $\aleph_1$ we determine the range of prime ideal spaces and show that any prescribed set of at most $\aleph_1$ points can be made primitive simultaneously.
-
-[PDF, 19 pp.](dini-spaces.pdf)
-
-## A Cantor set in the Dirichlet spectrum of the planar $p$-Laplacian
-
-For every $p<2$ sufficiently close to $2$, we construct a bounded connected planar domain on which the scalar Dirichlet $p$-Laplacian has a Cantor set of eigenvalues strictly between the second and third Krasnoselskii genus levels. The domain can be a disk with countably many closed disks and their single accumulation point removed. The eigenfunctions have two nodal domains and admit a continuous choice in both the energy and uniform norms. At the same fixed exponent, finitely perforated disks with circular boundary components admit arbitrarily many distinct eigenvalues in this gap. We minimize the Rayleigh quotient with two prescribed moments. Small holes near a moving nodal line allow us to split a degenerate critical point into two at different energies. The proof estimates the minimum, its multiplier and a constrained quadratic form separately.
-
-[PDF, 26 pp.](dirichlet-p-laplacian.pdf)
 
 ---
 
