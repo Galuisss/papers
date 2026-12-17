@@ -1,4 +1,4 @@
-# Other Papers by Xuyang Peng
+# Further Papers by Xuyang Peng
 
 ## The Szlenk index under Lipschitz quotients
 
@@ -133,4 +133,4 @@ For the static Gaussian Majorana SYK model, we derive the conformal two-point fu
 
 ---
 
-[Selected Papers](../) · [Further Contributions](../further-contributions/) · [Short Papers and Notes](../short-papers-and-notes/)
+[Highlights](../) · [Selected Papers](../further-contributions/) · [Other Papers](../short-papers-and-notes/)

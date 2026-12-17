@@ -1,4 +1,4 @@
-# Selected Papers by Xuyang Peng
+# Highlights by Xuyang Peng
 
 ## The asymptotic expansion of SU(2) Witten–Reshetikhin–Turaev invariants
 
@@ -48,4 +48,4 @@ We construct smooth projective schemes $Y_n$ over $\mathbb{Z}$, of relative dime
 
 ---
 
-[Further Contributions](further-contributions/) · [Other Papers](other-papers/) · [Short Papers and Notes](short-papers-and-notes/)
+[Selected Papers](further-contributions/) · [Further Papers](other-papers/) · [Other Papers](short-papers-and-notes/)

@@ -1,4 +1,4 @@
-# Short Papers and Notes by Xuyang Peng
+# Other Papers by Xuyang Peng
 
 ## A universal Kähler group
 
@@ -78,4 +78,4 @@ For each $n\ge 2$, the $n$-th $\ell^2$-Betti numbers of groups of type $F_\infty
 
 ---
 
-[Selected Papers](../) · [Further Contributions](../further-contributions/) · [Other Papers](../other-papers/)
+[Highlights](../) · [Selected Papers](../further-contributions/) · [Further Papers](../other-papers/)

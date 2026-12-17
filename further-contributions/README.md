@@ -1,4 +1,4 @@
-# Further Contributions by Xuyang Peng
+# Selected Papers by Xuyang Peng
 
 ## Identification with Continuous Latent Variables — Generic Failure and Recovery through Repeated Measurements
 
@@ -82,4 +82,4 @@ The main step is to approximate discounted values with polynomial dependence on 
 
 ---
 
-[Selected Papers](../) · [Other Papers](../other-papers/) · [Short Papers and Notes](../short-papers-and-notes/)
+[Highlights](../) · [Further Papers](../other-papers/) · [Other Papers](../short-papers-and-notes/)
