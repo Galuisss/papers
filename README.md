@@ -1,4 +1,4 @@
-# Highlights by Xuyang Peng
+# Highlights
 
 ## The asymptotic expansion of SU(2) Witten–Reshetikhin–Turaev invariants
 

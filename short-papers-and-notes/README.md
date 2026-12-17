@@ -1,4 +1,4 @@
-# Other Papers by Xuyang Peng
+# Other Papers
 
 ## A universal Kähler group
 

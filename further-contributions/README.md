@@ -1,4 +1,4 @@
-# Selected Papers by Xuyang Peng
+# Selected Papers
 
 ## Identification with Continuous Latent Variables — Generic Failure and Recovery through Repeated Measurements
 

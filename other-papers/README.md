@@ -1,4 +1,4 @@
-# Further Papers by Xuyang Peng
+# Further Papers
 
 ## The Szlenk index under Lipschitz quotients
 
