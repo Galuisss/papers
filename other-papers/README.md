@@ -96,7 +96,7 @@ For every $p<2$ sufficiently close to two, a bounded connected planar domain has
 
 ## Dini spaces and the range of primitive ideal spaces
 
-The primitive ideal spaces of separable nuclear $C^*$-algebras are exactly the second-countable, locally quasi-compact, sober $T_0$ spaces. The same characterization holds for all separable $C^*$-algebras.
+The primitive ideal spaces of separable nuclear $`C^*`$-algebras are exactly the second-countable, locally quasi-compact, sober $`T_0`$ spaces. The same characterization holds for all separable $`C^*`$-algebras.
 
 [PDF, 19 pp.](dini-spaces.pdf) · [Hexagon](https://hexagonmath.org/abs/2612.02764)
 
